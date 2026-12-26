@@ -1,6 +1,6 @@
 # CETs Review
 
-I needed to review for college entrance exams, but I couldn't afford a review center. So I built one.
+I needed to review for college entrance exams, but I couldn't afford a review center. So I built one, then shared it with my peers. As of December 2026, it has 181 users.
 
 **[Start reviewing](https://the-kalinaw.github.io/CETs-Review/)**. It's free. You only need an account, so it can save your progress.
 
